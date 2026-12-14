@@ -227,7 +227,9 @@ Maintained by **@darkvibez456**
   https://peekyou.com/
 
 - UserSearch  
-  https://usersearch.org/
+  https://usersearch.com/
+
+  Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 
 - Sherlock  
   https://sherlock-project.github.io/
